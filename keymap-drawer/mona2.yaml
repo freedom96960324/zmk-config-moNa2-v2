@@ -26,8 +26,8 @@ layers:
   - X
   - C
   - {t: V, h: bluetooth}
-  - {t: B, h: arrow}
-  - DELETE
+  - B
+  - {t: DELETE, h: kigou}
   - DOWN ARROW
   - N
   - M
@@ -36,9 +36,9 @@ layers:
   - Ctl+V
   - LEFT CONTROL
   - LEFT SHIFT
-  - LEFT ALT
+  - {t: LEFT ALT, h: kigou}
   - {t: LEFT ARROW, h: number}
-  - {t: SPACE, h: kigou}
+  - SPACE
   - {t: RIGHT ARROW, h: '5'}
   - BACKSPACE
   - ENTER
@@ -113,7 +113,7 @@ layers:
   - F3
   - F4
   - F5
-  - {t: ▽, type: trans}
+  - {type: held}
   - '['
   - ']'
   - '{'
@@ -124,7 +124,7 @@ layers:
   - LEFT SHIFT
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
